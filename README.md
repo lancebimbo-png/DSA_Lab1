@@ -131,4 +131,3 @@ The guided OpenCode workflow in the lab was followed:
 | Suggestion rejected | none (all suggestions verified by running and tracing output) |
 | Verification | Every method run in `main`, manual trace above matches actual console output |
 
-> Academic integrity statement: AI assisted learning, but every algorithm, complexity claim, and test result in this report was independently explained, traced, and verified by the student.
